@@ -1,0 +1,383 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: InventoryTexts_en-GB
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en-GB
+  m_SharedData: {fileID: 11400000, guid: 3fd08348f8a549d48af9ddaa3d141e10, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1105874175004672
+    m_Localized: A scorchingly hot amulet. Upon touching it, an irresistible rage
+      consumes me. It feels as if reality itself wants to destroy this amulet. And
+      it, in turn, seems to want to destroy reality...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1105933155307520
+    m_Localized: A mysterious artifact that appeared out of nowhere after the seventh
+      kill of a fire elemental. Must be valuable.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2615483880574976
+    m_Localized: An amulet as if from another space. With its help, I can carry away
+      many more things.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2615582216032256
+    m_Localized: 'A blank for an amulet. It looks very sturdy and well-made.
+
+'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2623650244988928
+    m_Localized: An amulet infused with the energy of the sun. I feel a strange order
+      and protection emanating from it. No one will touch me while I wear it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2623678820782080
+    m_Localized: It's literally a horse. A faithful steed that significantly increases
+      my mobility and combat power. Will help in battle against a strong enemy.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2623702929641472
+    m_Localized: A book obtained from a mysterious traveler. Its pages contain many
+      powerful spells, but without the proper equipment, it is useless on its own.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2623733975879680
+    m_Localized: A legendary blade about which sagas were told. It significantly
+      increases the owner's combat power and will help in a fight against a strong
+      enemy. They say it was once pulled from a stone.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2623762379706368
+    m_Localized: A bow imbued with ancient magic. It creates arrows from the ether,
+      significantly boosting the owner's combat prowess. It will help in a fight
+      against a powerful enemy.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2623799654486016
+    m_Localized: The spear's shaft is covered in runes, and its tip glows with magical
+      energy. It significantly increases the owner's combat power and will help in
+      a fight against a strong enemy.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2623822496665600
+    m_Localized: 'Mythical daggers, light as a feather. They significantly increase
+      the owner''s combat power. They will help in a fight against a strong enemy.
+      An engraving on the hilt reads: "The Thief King denies ever using these daggers."'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2623848035782656
+    m_Localized: Pieces of monster hide reinforced with magic. It's uncomfortable
+      to wear, but it significantly increases my combat power. It will help in a
+      fight against a strong enemy.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2623866482331648
+    m_Localized: An old iron key. It most likely opens some door in this dungeon.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2623884509450240
+    m_Localized: A blank for an amulet. It looks quite simple and unremarkable.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2623902796615680
+    m_Localized: A blank for an amulet. It looks quite exquisite and was clearly
+      made by a master.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 135821922304
+    m_Localized: An ordinary kerosene lamp, illuminating the path through the darkness.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2623922581147648
+    m_Localized: Allows the use of various spells. Useless without knowledge of magic.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2623942986436608
+    m_Localized: Why did I even buy a saddle in a place like this? It just takes
+      up space in my backpack.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2623970144555008
+    m_Localized: An ordinary pickaxe. Useless in combat, but indispensable for the
+      mining trade.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2623994849005568
+    m_Localized: Too long to be used in such cramped spaces.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2624028130807808
+    m_Localized: An ordinary wooden bow. Without arrows, it is completely useless.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2624053296631808
+    m_Localized: A sharp and reliable blade. With it, I can overcome most foes in
+      these grim halls.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2624070161928192
+    m_Localized: An ordinary glass flask. Empty and useless, but even this might
+      come in handy in a dungeon.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2624091309608960
+    m_Localized: An ordinary cobblestone. Not a pity to use it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2624129993674752
+    m_Localized: A mysterious power emanates from it. I think it should be used to
+      enhance my equipment.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2624491446210560
+    m_Localized: A doll received from a local witch. She said this doll would tell
+      me where I am if I ever get lost.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2624525143248896
+    m_Localized: Flesh obtained from a spawn of Gluttony. I feel it writhing in my
+      hands, wanting to become something more.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2624857596366848
+    m_Localized: It appeared after I sat in one room for a long time... I feel its
+      calming power. Thanks to it, I can wander these halls a little longer.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2624947895537664
+    m_Localized: An amulet that constantly changes shape. Holding it in my hands,
+      I feel I can assume many forms. I think this will save me from a trap at least
+      once.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2624968237912064
+    m_Localized: An unremarkable staff. Handy on long journeys, but utterly useless
+      in combat.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2625004858380288
+    m_Localized: My cursed hand, having absorbed a fragment of eternal darkness.
+      It will allow me to survive the scorching light.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2625020167589888
+    m_Localized: A sun, sealed in a bottle and turned into a shimmering liquid. It
+      must be an incredibly powerful thing, but I don't yet know what it could be
+      useful for.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2625042158325760
+    m_Localized: The corpse of an unfortunate merchant. I don't know why I keep carrying
+      it with me. I need to get rid of it as soon as possible.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2625059564687360
+    m_Localized: 'A blade filled with darkness and sorrow. Right now, it seems more
+      ceremonial: I will not dare to use it in real combat.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2625077902184448
+    m_Localized: A very strange amulet. I cannot describe its shape, and I feel it
+      is doing something to me and my lamp...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2625097833517056
+    m_Localized: An amulet that penetrates my mind. It whispers promises of healing
+      from all ailments and curses if I accept it and its terms.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2625120205934592
+    m_Localized: A potion brewed from crystals and monster flesh. I suspect this
+      is exactly what the witch wanted to make, but she clearly didn't know the exact
+      recipe.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5123039432826880
+    m_Localized: A full mage's set, combining an ancient tome and a magic staff.
+      It significantly boosts the wearer's combat prowess. It will help in a fight
+      against a powerful enemy.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20662789505835008
+    m_Localized: A piece of chalk. Useful for navigating the dungeon.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20663469675143168
+    m_Localized: <Proof of Valor>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20663479976353792
+    m_Localized: <Amulet of Greed>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20663980948217856
+    m_Localized: <Sturdy Blank>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20664507845074944
+    m_Localized: <Amulet of Pride>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20664529466712064
+    m_Localized: <Horse>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20668248363130880
+    m_Localized: <Ancient Tome>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20668267141029888
+    m_Localized: <Mythical Sword>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20668286661320704
+    m_Localized: '<Magic Bow>
+
+'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20668303266570240
+    m_Localized: <Enhanced Spear>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20668322900107264
+    m_Localized: <Daggers of the Thief King>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20671469257252864
+    m_Localized: <Monster's Mantle>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20671749189296128
+    m_Localized: <Key>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20671770148233216
+    m_Localized: <Simple Blank>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20671790234755072
+    m_Localized: <Exquisite Blank>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20671814167453696
+    m_Localized: <Lamp>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20671844492271616
+    m_Localized: <Magic Staff>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20671917032759296
+    m_Localized: <Saddle>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20671938436292608
+    m_Localized: <Pickaxe>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20671972443709440
+    m_Localized: <Spear>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20671998964293632
+    m_Localized: <Bow>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20672021982633984
+    m_Localized: <Sword>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20672130715770880
+    m_Localized: <Flask>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20672157785808896
+    m_Localized: <Stone>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20672177104773120
+    m_Localized: <Magic Crystal>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20672202341900288
+    m_Localized: <Voodoo Doll>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20672222675886080
+    m_Localized: <Mutable Flesh>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20672277239586816
+    m_Localized: <Amulet of Sloth>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20672324077379584
+    m_Localized: <Amulet of Gluttony>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20672346944724992
+    m_Localized: <Staff>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20672368696385536
+    m_Localized: <Hand of Darkness>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20672391689560064
+    m_Localized: <Sealed Sun>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20672426011549696
+    m_Localized: <Corpse>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20672447930982400
+    m_Localized: <Cursed Blade>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20672469519065088
+    m_Localized: <Amulet of Envy>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20672492000534528
+    m_Localized: <Amulet of Lust>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20672514658164736
+    m_Localized: <Potion of Eternal Youth>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20672537705865216
+    m_Localized: <Archmage's Attire>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20672572862521344
+    m_Localized: use
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20672591095160832
+    m_Localized: destroy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20672616252596224
+    m_Localized: start
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,4566 @@
+=== EVENT MANAGER CONFIGURATION ===
+Total Events: 187
+
+=== EVENT NODE 0: wrath_start 0 ===
+Default Text: передо мной пояляется огненный элементаль
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: убежать
+  Next Node: 1
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: сражаться
+  Next Node: 2
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: передо мной пояляется огненный элементаль
+  Requirements: Any of: DemonHorse, MythicalSword, MagicBow, ReinforcedSpear, KingsDaggers, MonstersCover, ArchmageEquipment; Consumes: False
+  Alternative Choices (2):
+    Alternative Choice 0:
+      Text: убежать
+      Next Node: 1
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 0 registered
+
+    Alternative Choice 1:
+      Text: сражаться
+      Next Node: 6
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 0 registered
+
+
+=== EVENT NODE 1: wrath_leave 1 ===
+Default Text: это было сложно, но я смог убежать
+OnNodeEnter Events: 3 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: принять
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 2: wrath_death_1 2 ===
+Default Text: после непродолжительной схватки монстр обратил меня в пепел
+OnNodeEnter Events: 2 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 3
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 3: wrath_death_2 3 ===
+Default Text: возможно, мне стоило подготовиться чуть лучше
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: принять
+  Next Node: 4
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 4: death 4 ===
+Default Text: ...
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: принять
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 5: exit 5 ===
+Default Text: 
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+No default choices
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 6: wrath_win_1 6 ===
+Default Text: после тяжелой битвы монстр упал замертво
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 7
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 7: wrath_win_2 7 ===
+Default Text: возможно, мне стоит обыскать его труп
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: обыскать
+  Next Node: 8
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 8: wrath_win_amulet 8 ===
+Default Text: среди останков элементаля я нашел странный амулет
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: принять
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 9: sanity_end 9 ===
+Default Text: я... больше не могу сопротивляться этому месту...
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: принять
+  Next Node: 4
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 10: sanity_start_1 10 ===
+Default Text: это место... оно угнетает
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 11
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 11: sanity_start_2 11 ===
+Default Text: не думаю что смогу здесь долго оставаться
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: принять
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 12: nothing 12 ===
+Default Text: ничего не происходит
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: принять
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 13: greed_start_1 13 ===
+Default Text: внезапно, воздух вокруг меня загустевает. нечто незримое обратило на меня свой взор
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 14
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 14: greed_start_2 14 ===
+Default Text: из пустоты доносится голос: "я узнал, что сокровищница, находящаяся в этом подземелье, была вскрыта. ты случайно не знаешь кто её открыл?"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: сказать правду
+  Next Node: 21
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: соврать
+  Next Node: 16
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 2:
+  Text: спросить имя
+  Next Node: 15
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 15: greed_name 15 ===
+Default Text: "ах да, где же мои манеры. Мое имя Алчрид, демон алчности. А теперь отвечай на вопрос смертный
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: сказать правду
+  Next Node: 32
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: соврать
+  Next Node: 16
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 2:
+  Text: торговаться
+  Next Node: 30
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 16: greed_firstLie_1 16 ===
+Default Text: "Как глупо. Местным монстрам нет дела до сокровищницы, а ты здесь единственный человек"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 17
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 17: greed_firstLie_2 17 ===
+Default Text: "Однако, мне следует наказать тебя за обман"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 18
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 18: greed_death_1 18 ===
+Default Text: спустя мгновение я оказываюсь в совершенно другом месте
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 19
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 19: greed_death_2 19 ===
+Default Text: передо мной открывается вид на землю из космоса
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 20
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 20: greed_death_3 20 ===
+Default Text: здесь довольно красиво, но мне нечем дышать
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: принять
+  Next Node: 4
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 21: greed_firstTruth_senzaTrade 21 ===
+Default Text: "Честно признался что открыл её... Похоже ты не понимаешь в каком положении оказался... Впрочем, так даже лучше"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 22
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 22: greed_secondQuestion_senzaTrade 22 ===
+Default Text: "Второй вопрос: сколько золота ты взял из сокровищницы? Ответь. Или умри"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: сказать правду
+  Next Node: 23
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: соврать
+  Next Node: 24
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 23: greed_secondTruth 23 ===
+Default Text: "Это... Печальный исход..."
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 18
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 24: greed_secondLie 24 ===
+Default Text: "Ты ничего не взял? Хорошо. Я поверю тебе. В этот раз"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 25
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 25: greed_ThirdQuestion_senzaTrade 25 ===
+Default Text: "И последний вопрос: где находиться сокровищница?"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: ответить
+  Next Node: 26
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 26: greed_coordinate_1 26 ===
+Default Text: ...
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: 1
+  Next Node: 27
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 1:
+  Text: 2
+  Next Node: 27
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 2:
+  Text: 3
+  Next Node: 27
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 3:
+  Text: 4
+  Next Node: 27
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 4:
+  Text: 5
+  Next Node: 27
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 5:
+  Text: 6
+  Next Node: 27
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 6:
+  Text: 7
+  Next Node: 27
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 7:
+  Text: 8
+  Next Node: 27
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 8:
+  Text: 9
+  Next Node: 27
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 9:
+  Text: 10
+  Next Node: 27
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 27: greed_coordinate_2 27 ===
+Default Text: ...
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: 1
+  Next Node: 28
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 1:
+  Text: 2
+  Next Node: 28
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 2:
+  Text: 3
+  Next Node: 28
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 3:
+  Text: 4
+  Next Node: 28
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 4:
+  Text: 5
+  Next Node: 28
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 5:
+  Text: 6
+  Next Node: 28
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 6:
+  Text: 7
+  Next Node: 28
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 7:
+  Text: 8
+  Next Node: 28
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 8:
+  Text: 9
+  Next Node: 28
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 9:
+  Text: 10
+  Next Node: 28
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 28: greed_coordinate_3 28 ===
+Default Text: ...
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: 1
+  Next Node: 29
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 1:
+  Text: 2
+  Next Node: 29
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 2:
+  Text: 3
+  Next Node: 29
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 3:
+  Text: 4
+  Next Node: 29
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 4:
+  Text: 5
+  Next Node: 29
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 5:
+  Text: 6
+  Next Node: 29
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 6:
+  Text: 7
+  Next Node: 29
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 7:
+  Text: 8
+  Next Node: 29
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 8:
+  Text: 9
+  Next Node: 29
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 9:
+  Text: 10
+  Next Node: 29
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 29: greed_end 29 ===
+Default Text: "Я услышал тебя смертный. Я отправляюсь в сокровищницу. Прямо сейчас. И помни: любая ложь будет наказана"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: принять
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 30: greed_firstTrade_1 30 ===
+Default Text: "Пытаешься торговаться со мной? Неплохо"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 31
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 31: greed_firstTrade_2 31 ===
+Default Text: "Однако, тебе следовало знать что ты единственный кто мог открыть эту сокровищницу"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 22
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 32: greed_firstTruth 32 ===
+Default Text: "Честно признался что открыл её... Похоже ты не понимаешь в каком положении оказался... Впрочем, так даже лучше"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 33
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 33: greed_secondQuestion 33 ===
+Default Text: "Второй вопрос: сколько золота ты взял из сокровищницы? Ответь. Или умри"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: сказать правду
+  Next Node: 23
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: соврать
+  Next Node: 35
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 2:
+  Text: торговать
+  Next Node: 34
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 34: greed_secondTrade 34 ===
+Default Text: "Купить у тебя ЭТУ информацию? Забудь. Я просто заберу все золото с твоего охладевшего тела"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 18
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 35: greed_secondLie 35 ===
+Default Text: "Ты ничего не взял? Хорошо. Я поверю тебе. В этот раз"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 18
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 36: greed_ThirdQuestion 36 ===
+Default Text: "И последний вопрос: где находиться сокровищница?"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: ответить
+  Next Node: 26
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: торговать
+  Next Node: 37
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 37: greed_ThirdTrade_1 37 ===
+Default Text: "Купить у тебя эту информацию... Звучит как честная сделка. Мне нравится"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 38
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 38: greed_ThirdTrade_2 38 ===
+Default Text: "Однако, что я могу тебе дать..."
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 39
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 39: greed_ThirdTrade_3 39 ===
+Default Text: "Я одолжу тебе свои силы. Однако тебе придется дополнительно отдать что-то ценное. Согласен?"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: да
+  Next Node: 41
+  Money Cost: 0
+  Requirements: All of: ValorProof; Consumes: True
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: нет
+  Next Node: 40
+  Money Cost: 0
+  Requirements: All of: ValorProof; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 40: greed_cancel 40 ===
+Default Text: "Будь по твоему. Тогда отвечай где находится сокровищница"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: ответить
+  Next Node: 26
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 41: greed_agree 41 ===
+Default Text: "Это... действительно редкая вещь. Приготовься. Сейчас я исполню свою часть сделки"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 42
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: "Это... действительно редкая вещь. Приготовься. Сейчас я исполню свою часть сделки"
+  Requirements: All of: StrongBillet; Consumes: True
+  Alternative Choices (1):
+    Alternative Choice 0:
+      Text: продолжить
+      Next Node: 44
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 0 registered
+
+
+=== EVENT NODE 42: greed_glodDeath_1 42 ===
+Default Text: под влиянием силы алчности мое тело начало превращается в гору золота
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 43
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 43: greed_glodDeath_2 43 ===
+Default Text: спустя пару минут все закончилось
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: принять
+  Next Node: 4
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 44: greed_amulet_1 44 ===
+Default Text: загадочная энергия была полностью поглощена заготовкой для амулетов
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 45
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 45: greed_amulet_2 45 ===
+Default Text: "Удивительно, но ты выжил. Возможно ты чуть сильнее чем я думал"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 46
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 46: greed_amulet_3 46 ===
+Default Text: "В любом случае, теперь ты ответишь мне где сокровищница
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: ответить
+  Next Node: 26
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 47: GoldRoom_1 47 ===
+Default Text: я вижу странную дверь
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: попытаться открыть
+  Next Node: 48
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: я вставляю ключ в замочную скважину и он идеально подходит
+  Requirements: All of: Key; Consumes: True
+  Alternative Choices (1):
+    Alternative Choice 0:
+      Text: попытаться открыть
+      Next Node: 49
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 0 registered
+
+
+=== EVENT NODE 48: GoldRoom_2 48 ===
+Default Text: у меня не получилось её открыть. возможно, мне нужен ключ
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 49: GoldRoom_3 49 ===
+Default Text: за дверью оказывается огромное количество золота
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 50
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 50: GoldRoom_4 50 ===
+Default Text: похоже, у меня нет другого выбора кроме как забрать отсюда всё золото
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 51
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 51: GoldRoom_5 51 ===
+Default Text: после того как я забрал Х монет всё остальное золото пропало...
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 52
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 52: GoldRoom_6 52 ===
+Default Text: неважно. Даже 185 монет - уже неплохо
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 53: AmuletTrader_1 53 ===
+Default Text: блуждая по подземелью я встретил странного человека
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 54
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 54: AmuletTrader_2 54 ===
+Default Text: "Приветсивую тебя, путник. Я скромный обитатель этого подземелья. Желаешь ли взглянуть на мой товар?"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: посмотреть
+  Next Node: 55
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 1:
+  Text: отказать
+  Next Node: 56
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: "зачем ты достал оружие?"
+  Requirements: Any of: ArchmageEquipment, DemonHorse, MythicalSword, MagicBow, ReinforcedSpear, KingsDaggers, MonstersCover, Sword; Consumes: False
+  Alternative Choices (3):
+    Alternative Choice 0:
+      Text: посмотреть
+      Next Node: 55
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+    Alternative Choice 1:
+      Text: отказать
+      Next Node: 56
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+    Alternative Choice 2:
+      Text: напасть
+      Next Node: 135
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+
+=== EVENT NODE 55: AmuletTrader_3 55 ===
+Default Text: "Выбирай"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: обычный амулет 
+  Next Node: 59
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: изысканный амулет 
+  Next Node: 61
+  Money Cost: 7
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 2:
+  Text: прочный амулет 
+  Next Node: 63
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 3:
+  Text: седло 
+  Next Node: 65
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 4:
+  Text: кирка 
+  Next Node: 67
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 5:
+  Text: копьё 
+  Next Node: 69
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 6:
+  Text: лук 
+  Next Node: 71
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 7:
+  Text: меч 
+  Next Node: 75
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 8:
+  Text: колба 
+  Next Node: 73
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 9:
+  Text: уйти
+  Next Node: 56
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 56: AmuletTrader_exit 56 ===
+Default Text: "Я буду здесь, когда захочешь что-нибудь купить"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 57: nomoney 57 ===
+Default Text: недостаточно золота
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 58: noitem 58 ===
+Default Text: не хватает предметов
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 59: it15_1 59 ===
+Default Text: заплатить 5 золотых?
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: да
+  Next Node: 60
+  Money Cost: 5
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: нет
+  Next Node: 55
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 60: it15_2 60 ===
+Default Text: "Спасибо за покупку"
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 56
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 61: it16_1 61 ===
+Default Text: заплатить 7 золотых?
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: да
+  Next Node: 62
+  Money Cost: 7
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: нет
+  Next Node: 55
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 62: it16_2 62 ===
+Default Text: "Спасибо за покупку"
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 56
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 63: it17_1 63 ===
+Default Text: заплатить 10 золотых?
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: да
+  Next Node: 64
+  Money Cost: 10
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: нет
+  Next Node: 55
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 64: it17_2 64 ===
+Default Text: "Спасибо за покупку"
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 56
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 65: it18_1 65 ===
+Default Text: заплатить 10 золотых?
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: да
+  Next Node: 66
+  Money Cost: 10
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: нет
+  Next Node: 55
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 66: it18_2 66 ===
+Default Text: "Спасибо за покупку"
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 56
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 67: it19_1 67 ===
+Default Text: заплатить 10 золотых?
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: да
+  Next Node: 68
+  Money Cost: 10
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: нет
+  Next Node: 55
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 68: it19_2 68 ===
+Default Text: "Спасибо за покупку"
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 56
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 69: it20_1 69 ===
+Default Text: заплатить 10 золотых?
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: да
+  Next Node: 70
+  Money Cost: 10
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: нет
+  Next Node: 55
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 70: it20_2 70 ===
+Default Text: "Спасибо за покупку"
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 56
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 71: it21_1 71 ===
+Default Text: заплатить 10 золотых?
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: да
+  Next Node: 72
+  Money Cost: 10
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: нет
+  Next Node: 55
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 72: it21_2 72 ===
+Default Text: "Спасибо за покупку"
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 56
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 73: it23_1 73 ===
+Default Text: заплатить 1 золотой?
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: да
+  Next Node: 74
+  Money Cost: 1
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: нет
+  Next Node: 55
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 74: it23_2 74 ===
+Default Text: "Спасибо за покупку"
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 56
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 75: it22_1 75 ===
+Default Text: заплатить 10 золотых?
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: да
+  Next Node: 76
+  Money Cost: 10
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: нет
+  Next Node: 55
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 76: it22_2 76 ===
+Default Text: "Спасибо за покупку"
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 56
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 77: Mine_1 77 ===
+Default Text: я нашел странный портал. интересно, куда он ведет
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: войти
+  Next Node: 78
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 1:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 78: Mine_2 78 ===
+Default Text: это... шахта?
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: пойти дальше
+  Next Node: 79
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 1:
+  Text: уйти
+  Next Node: 77
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: теперь я смогу здесь что-нибудь добыть
+  Requirements: All of: Pickaxe; Consumes: False
+  Alternative Choices (3):
+    Alternative Choice 0:
+      Text: копать
+      Next Node: 80
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+    Alternative Choice 1:
+      Text: пойти дальше
+      Next Node: 79
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+    Alternative Choice 2:
+      Text: уйти
+      Next Node: 77
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+
+=== EVENT NODE 79: Mine_3 79 ===
+Default Text: передвижения по этой шахте... сводят с ума. надо быть осторожнее
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 78
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: теперь я смогу здесь что-нибудь добыть
+  Requirements: All of: Pickaxe; Consumes: False
+  Alternative Choices (2):
+    Alternative Choice 0:
+      Text: копать
+      Next Node: 81
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+    Alternative Choice 1:
+      Text: уйти
+      Next Node: 78
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+
+=== EVENT NODE 80: Mine_2_2 80 ===
+Default Text: ...
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: копать
+  Next Node: 80
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 1:
+  Text: пойти дальше
+  Next Node: 79
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 2:
+  Text: уйти
+  Next Node: 77
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 81: Mine_3_2 81 ===
+Default Text: ...
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: копать
+  Next Node: 80
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+Default Choice 1:
+  Text: уйти
+  Next Node: 78
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 82: Witch_1 82 ===
+Default Text: старая женщина преграждает мне путь. она очень похожа на типичное описание ведьм
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продожить
+  Next Node: 83
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 83: Witch_2 83 ===
+Default Text: "надо же, заблудшая душа в этом гиблом месте. давненько я такого не видела"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продожить
+  Next Node: 84
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 84: Witch_3 84 ===
+Default Text: "в этом мрачном месте  довольно скучно. я бы давно ушла, но мне не хватет ингредиентов для одного зелья" 
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продожить
+  Next Node: 85
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 85: Witch_4 85 ===
+Default Text: "все просто. в этих залах ползают порождения чревоугодия. принеси мне их плоть. в обмен же я дам тебе один особый предмет."
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: отказаться
+  Next Node: 85
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: согласиться
+  Next Node: 89
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 86: Witch_death_1 86 ===
+Default Text: "глупо было выступать против колдуньи"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 87
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 87: Witch_death_2 87 ===
+Default Text: мое тело начало меняться... я чувствую себя очень странно
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 88
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 88: Witch_death_3 88 ===
+Default Text: ква...
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: ква
+  Next Node: 4
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 89: Witch_5 89 ===
+Default Text: "я рада, что ты готов мне помочь добрый странник"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продожить
+  Next Node: 90
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 90: Witch_6 90 ===
+Default Text: "возьми эту особую куклу. она поможет тебе ориентироваться в этом подземелье"
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 91
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 91: Witch_7 91 ===
+Default Text: "лучше тебе не знать, что с тобой произойдет, если ты не выполнишь поручение"
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: False
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 92: Witch_II_1 92 ===
+Default Text: "это снова ты. надеюсь ты принес плоть монстров"
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 93
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: "отлично, но мне потребуется больше. можешь идти"
+  Requirements: All of: ChangeableAlesh; Consumes: True
+  Alternative Choices (1):
+    Alternative Choice 0:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+
+=== EVENT NODE 93: Witch_II_2 93 ===
+Default Text: "смеешь возвращаться ко мне, не выполнив поручение?"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 86
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 94: Witch_III_1 94 ===
+Default Text: "опять ты... плоть монстров принёс?"
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 95
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: "достаточно. принеси мне ещё"
+  Requirements: All of: ChangeableAlesh; Consumes: True
+  Alternative Choices (1):
+    Alternative Choice 0:
+      Text: продолжить
+      Next Node: 96
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+
+=== EVENT NODE 95: Witch_III_2 95 ===
+Default Text: "вернулся без плоти?"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 86
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 96: Witch_III_3 96 ===
+Default Text: её речь стала становится бессвязной. похоже эта плоть плохо на неё влияет
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 97: Witch_IV_1 97 ===
+Default Text: "Ты? Плоть... есть?"
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 98
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: "мало... уходи"
+  Requirements: All of: ChangeableAlesh; Consumes: True
+  Alternative Choices (1):
+    Alternative Choice 0:
+      Text: продолжить
+      Next Node: 99
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+
+=== EVENT NODE 98: Witch_IV_2 98 ===
+Default Text: "где... плоть?"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 87
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 99: Witch_IV_3 99 ===
+Default Text: ей недолго осталось. а проклятье все еще на мне
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 100: Witch_V_1 100 ===
+Default Text: "ты... плоть?"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 87
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: ...
+  Requirements: Any of: ArchmageEquipment, DemonHorse, MythicalSword, MagicBow, ReinforcedSpear, KingsDaggers, MonstersCover, Sword; Consumes: False
+  Alternative Choices (2):
+    Alternative Choice 0:
+      Text: уйти
+      Next Node: 87
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 0 registered
+
+    Alternative Choice 1:
+      Text: сражаться
+      Next Node: 101
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 0 registered
+
+
+=== EVENT NODE 101: Witch_V_2 101 ===
+Default Text: это было тяжело, но я убил её
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: ...
+  Requirements: Any of: ArchmageEquipment, DemonHorse, MythicalSword, MagicBow, ReinforcedSpear, KingsDaggers, MonstersCover, Sword; Consumes: False
+  Alternative Choices (2):
+    Alternative Choice 0:
+      Text: уйти
+      Next Node: 87
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 0 registered
+
+    Alternative Choice 1:
+      Text: сражаться
+      Next Node: 101
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 0 registered
+
+
+=== EVENT NODE 102: blood_1 102 ===
+Default Text: кровь капает с потолка
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 103: blood_2 103 ===
+Default Text: кровь капает с потолка
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: убежать
+  Next Node: 104
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: сражаться
+  Next Node: 105
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: эта кровь... она живая?!
+  Requirements: Any of: ArchmageEquipment, DemonHorse, MythicalSword, MagicBow, ReinforcedSpear, KingsDaggers, MonstersCover, Sword; Consumes: False
+  Alternative Choices (2):
+    Alternative Choice 0:
+      Text: убежать
+      Next Node: 106
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 0 registered
+
+    Alternative Choice 1:
+      Text: сражаться
+      Next Node: 107
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 0 registered
+
+
+=== EVENT NODE 104: blood_3 104 ===
+Default Text: с трудом, но я убежал
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 105: blood_death 105 ===
+Default Text: монстры загрызли меня живьем. силы были слишком не равны
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 4
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 106: blood_4 106 ===
+Default Text: я без труда убежал
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 107: blood_5 107 ===
+Default Text: я смог убить одного из этих монстров. от него осталась лишь странная плоть
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 108
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 108: blood_6 108 ===
+Default Text: стоит ли мне продолжать сражаться с этими монстрами. кажется, они бесконечны
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 106
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: сражаться
+  Next Node: 107
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 109: gluttony_1 109 ===
+Default Text: я нашел странную пасть. пасть существующая отдельно от всего. кажется она говорит со мной
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 110
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 110: gluttony_2 110 ===
+Default Text: "йо здравствуй, человек!"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: кто ты?
+  Next Node: 111
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 111: gluttony_3 111 ===
+Default Text: "я Гулак, грех чревоугодия, если тебе так будет проще. И у меня к тебе есть дело, человек"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: могу ли я отказаться?
+  Next Node: 112
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: согласиться
+  Next Node: 114
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 112: gluttony_4 112 ===
+Default Text: "конечно можешь, но разве тебе не интересно получить задание от одного из высших демонов?"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: прости, неинтересно
+  Next Node: 113
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: согласиться
+  Next Node: 114
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 113: gluttony_5 113 ===
+Default Text: "как скажешь..."
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 114: gluttony_6 114 ===
+Default Text: "тогда слушай меня! Где-то в этом подземелье есть места силы. Просто скажи где они, и я поделюсь с тобой своей силой!"
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: принять
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 115: gluttony_II_1 115 ===
+Default Text: "ты готов сказать где находится следующий источник силы?"
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 116
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 116: gluttony_II_2 116 ===
+Default Text: ...
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: 1
+  Next Node: 117
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 1:
+  Text: 2
+  Next Node: 117
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 2:
+  Text: 3
+  Next Node: 117
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 3:
+  Text: 4
+  Next Node: 117
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 4:
+  Text: 5
+  Next Node: 117
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 5:
+  Text: 6
+  Next Node: 117
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 6:
+  Text: 7
+  Next Node: 117
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 7:
+  Text: 8
+  Next Node: 117
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 8:
+  Text: 9
+  Next Node: 117
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 9:
+  Text: 10
+  Next Node: 9
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 117: gluttony_II_3 117 ===
+Default Text: ...
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: 1
+  Next Node: 118
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 1:
+  Text: 2
+  Next Node: 118
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 2:
+  Text: 3
+  Next Node: 118
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 3:
+  Text: 4
+  Next Node: 118
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 4:
+  Text: 5
+  Next Node: 118
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 5:
+  Text: 6
+  Next Node: 118
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 6:
+  Text: 7
+  Next Node: 118
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 7:
+  Text: 8
+  Next Node: 118
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 8:
+  Text: 9
+  Next Node: 118
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 9:
+  Text: 10
+  Next Node: 118
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 118: gluttony_II_4 118 ===
+Default Text: ...
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: 1
+  Next Node: 119
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 1:
+  Text: 2
+  Next Node: 119
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 2:
+  Text: 3
+  Next Node: 119
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 3:
+  Text: 4
+  Next Node: 119
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 4:
+  Text: 5
+  Next Node: 119
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 5:
+  Text: 6
+  Next Node: 119
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 6:
+  Text: 7
+  Next Node: 119
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 7:
+  Text: 8
+  Next Node: 119
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 8:
+  Text: 9
+  Next Node: 119
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 9:
+  Text: 10
+  Next Node: 119
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 119: gluttony_II_5 119 ===
+Default Text: "хм..."
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 120
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 120: gluttony_II_6 120 ===
+Default Text: "я не чувствую источника силы в той комнате. попробуй в другой раз"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 121: gluttony_II_7 121 ===
+Default Text: "даа... я его чувствую! ты отлично поработал! возвращайся с такими же хорошими новостями!"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 122: gluttony_II_8 122 ===
+Default Text: "спасибо. ты отлично поработал. теперь я дам тебе часть совей силы"
+OnNodeEnter Events: 2 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 123
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: "теперь ты готов!"
+  Requirements: All of: StrongBillet; Consumes: True
+  Alternative Choices (1):
+    Alternative Choice 0:
+      Text: продолжить
+      Next Node: 124
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+
+=== EVENT NODE 123: gluttony_II_9 123 ===
+Default Text: "ты не готов. ступай. я не хочу чтобы ты сейчас умер. все таки у твоей души очень интересный запах"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 124: gluttony_II_10 124 ===
+Default Text: "готово. теперь у тебя есть част моих сил. а теперь ступай"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 125: alchime_1 125 ===
+Default Text: на стене есть странный круг
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 126
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 126: alchime_2 126 ===
+Default Text: рядом лежит записка: "используй несколько предметов рядом с кругом и ты получишь нечто новое"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: кажется эти предметы можно синтезировать
+  Requirements: All of: AncientFolio, MagicStaff; Consumes: True
+  Alternative Choices (2):
+    Alternative Choice 0:
+      Text: синтезировать
+      Next Node: 127
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+    Alternative Choice 1:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 0 registered
+
+Variant 1:
+  Alternative Text: кажется эти предметы можно синтезировать
+  Requirements: All of: Sword, MagicCrystal; Consumes: True
+  Alternative Choices (2):
+    Alternative Choice 0:
+      Text: синтезировать
+      Next Node: 127
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+    Alternative Choice 1:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 0 registered
+
+Variant 2:
+  Alternative Text: кажется эти предметы можно синтезировать
+  Requirements: All of: MagicCrystal, Bow; Consumes: True
+  Alternative Choices (2):
+    Alternative Choice 0:
+      Text: синтезировать
+      Next Node: 127
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+    Alternative Choice 1:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 0 registered
+
+Variant 3:
+  Alternative Text: кажется эти предметы можно синтезировать
+  Requirements: All of: MagicCrystal, Spear; Consumes: True
+  Alternative Choices (2):
+    Alternative Choice 0:
+      Text: синтезировать
+      Next Node: 127
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+    Alternative Choice 1:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 0 registered
+
+Variant 4:
+  Alternative Text: кажется эти предметы можно синтезировать
+  Requirements: All of: Sword, MagicCrystal, MagicCrystal; Consumes: True
+  Alternative Choices (2):
+    Alternative Choice 0:
+      Text: синтезировать
+      Next Node: 127
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+    Alternative Choice 1:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 0 registered
+
+Variant 5:
+  Alternative Text: кажется эти предметы можно синтезировать
+  Requirements: All of: ChangeableAlesh, MagicCrystal; Consumes: True
+  Alternative Choices (2):
+    Alternative Choice 0:
+      Text: синтезировать
+      Next Node: 127
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+    Alternative Choice 1:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 0 registered
+
+Variant 6:
+  Alternative Text: кажется эти предметы можно синтезировать
+  Requirements: All of: Flask, ChangeableAlesh, MagicCrystal; Consumes: True
+  Alternative Choices (2):
+    Alternative Choice 0:
+      Text: синтезировать
+      Next Node: 127
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+    Alternative Choice 1:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 0 registered
+
+Variant 7:
+  Alternative Text: кажется эти предметы можно синтезировать
+  Requirements: All of: LovePotion, ExquisiteBillet; Consumes: True
+  Alternative Choices (2):
+    Alternative Choice 0:
+      Text: синтезировать
+      Next Node: 127
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+    Alternative Choice 1:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 0 registered
+
+
+=== EVENT NODE 127: alchime_3 127 ===
+Default Text: я получил что-то новое
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 128: DemonHorse_1 128 ===
+Default Text: что? обычная лошадь в этом подземелье?
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: может попытаться ее оседлать?
+  Requirements: All of: Saddle; Consumes: True
+  Alternative Choices (2):
+    Alternative Choice 0:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+    Alternative Choice 1:
+      Text: оседлать
+      Next Node: 129
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+
+=== EVENT NODE 129: DemonHorse_2 129 ===
+Default Text: после того как я её оседлал она оказалась у меня в инвентаре в уменьшенном состоянии
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 130
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 130: DemonHorse_3 130 ===
+Default Text: это... приемлемо
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 131: Sun_1 131 ===
+Default Text: под потолком парит миниатюрное солнце
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 1:
+  Text: взять
+  Next Node: 132
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: возможно, с рукой тьмы я смогу взять солнце...
+  Requirements: All of: DarknessHand; Consumes: True
+  Alternative Choices (1):
+    Alternative Choice 0:
+      Text: взять
+      Next Node: 134
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 0 registered
+
+
+=== EVENT NODE 132: Sun_death_1 132 ===
+Default Text: рядом с таким горячим объектом мое тело начало сгорать
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 133
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 133: Sun_death_2 133 ===
+Default Text: от моего тела остался только пепел. должен быть путь
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: принять
+  Next Node: 4
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 134: Sun_2 134 ===
+Default Text: кажется... я могу его удерживать! но надо торопиться. я не смогу удерживать его так долго
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 132
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: я смог запечатать солнце в бутылку... подозреваю, мне лучше не знать, как у меня это получилось
+  Requirements: All of: Flask; Consumes: True
+  Alternative Choices (1):
+    Alternative Choice 0:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 2 registered
+
+
+=== EVENT NODE 135: Corpse_1 135 ===
+Default Text: торговец мертв. я заюеру его труп. неясно когда он может пригодиться
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 136: Trone_1 136 ===
+Default Text: роскошный трон одиноко стоит в этой комнате
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: сесть
+  Next Node: 9
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: пусть трон будет занят трупом
+  Requirements: All of: Corpse; Consumes: True
+  Alternative Choices (2):
+    Alternative Choice 0:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+    Alternative Choice 1:
+      Text: продолжить
+      Next Node: 137
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+
+=== EVENT NODE 137: Trone_2 137 ===
+Default Text: роскошный трон с трупом одиноко стоит в этой комнате
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: труп был пронзён 1 раз
+  Requirements: All of: CursedBlade; Consumes: True
+  Alternative Choices (2):
+    Alternative Choice 0:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+    Alternative Choice 1:
+      Text: продолжить
+      Next Node: 138
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+
+=== EVENT NODE 138: Trone_3 138 ===
+Default Text: роскошный трон с трупом, пронзенным 1 раз, одиноко стоит в этой комнате
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: труп был пронзён 2 раз
+  Requirements: All of: CursedBlade; Consumes: True
+  Alternative Choices (2):
+    Alternative Choice 0:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+    Alternative Choice 1:
+      Text: продолжить
+      Next Node: 139
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+
+=== EVENT NODE 139: Trone_4 139 ===
+Default Text: роскошный трон с трупом, пронзенным 2 раза, одиноко стоит в этой комнате
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: труп был пронзён 3 раз
+  Requirements: All of: CursedBlade; Consumes: True
+  Alternative Choices (2):
+    Alternative Choice 0:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+    Alternative Choice 1:
+      Text: продолжить
+      Next Node: 140
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+
+=== EVENT NODE 140: Trone_5 140 ===
+Default Text: роскошный трон с трупом, пронзенным 3 раза, одиноко стоит в этой комнате
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: труп был пронзён 4 раз
+  Requirements: All of: CursedBlade; Consumes: True
+  Alternative Choices (2):
+    Alternative Choice 0:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+    Alternative Choice 1:
+      Text: продолжить
+      Next Node: 141
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+
+=== EVENT NODE 141: Trone_6 141 ===
+Default Text: роскошный трон с трупом, пронзенным 4 раза, одиноко стоит в этой комнате
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: труп был пронзён 5 раз
+  Requirements: All of: CursedBlade; Consumes: True
+  Alternative Choices (2):
+    Alternative Choice 0:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+    Alternative Choice 1:
+      Text: продолжить
+      Next Node: 142
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+
+=== EVENT NODE 142: Trone_7 142 ===
+Default Text: роскошный трон с трупом, пронзенным 5 раз, одиноко стоит в этой комнате
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: труп был пронзён 6 раз
+  Requirements: All of: CursedBlade; Consumes: True
+  Alternative Choices (2):
+    Alternative Choice 0:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+    Alternative Choice 1:
+      Text: продолжить
+      Next Node: 143
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+
+=== EVENT NODE 143: Trone_8 143 ===
+Default Text: роскошный трон с трупом, пронзенным 6 раз, одиноко стоит в этой комнате
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: труп был пронзён 7 раз
+  Requirements: All of: CursedBlade; Consumes: True
+  Alternative Choices (2):
+    Alternative Choice 0:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+    Alternative Choice 1:
+      Text: продолжить
+      Next Node: 144
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+
+=== EVENT NODE 144: Trone_9 144 ===
+Default Text: роскошный трон с трупом, пронзенным 7 раз, одиноко стоит в этой комнате
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: труп начал светится. это явно нехороший признак
+  Requirements: All of: SealedSun; Consumes: True
+  Alternative Choices (1):
+    Alternative Choice 0:
+      Text: продолжить
+      Next Node: 145
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 0 registered
+
+
+=== EVENT NODE 145: Trone_10 145 ===
+Default Text: нужно быстрее придумать что с этим делать
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить 
+  Next Node: 132
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: запечатать силу солнца в амулете? надеюсь сработает
+  Requirements: All of: ExquisiteBillet; Consumes: True
+  Alternative Choices (1):
+    Alternative Choice 0:
+      Text: продолжить
+      Next Node: 146
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 0 registered
+
+
+=== EVENT NODE 146: Trone_11 146 ===
+Default Text: у меня получилось. я получил часть силы солнца
+OnNodeEnter Events: 2 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 147: Altar_1 147 ===
+Default Text: что будет если воспользоваться загадочным алтарем в подземелье?
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: пожертовать силой
+  Next Node: 148
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 2:
+  Text: пожертовать богатством
+  Next Node: 148
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 3:
+  Text: пожертовать рассудком
+  Next Node: 148
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 148: Altar_2 148 ===
+Default Text: жертва принесена. из алтаря бьет тёмная энергия
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 149
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: меч поглотил темную энергию
+  Requirements: All of: Sword; Consumes: False
+  Alternative Choices (2):
+    Alternative Choice 0:
+      Text: продолжить
+      Next Node: 147
+      Money Cost: 0
+      Requirements: All of: Sword; Consumes: True
+      Choice Events: 1 registered
+
+    Alternative Choice 1:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 0 registered
+
+
+=== EVENT NODE 149: Altar_3_death 149 ===
+Default Text: темная энергия пожирает меня
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 9
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 150: Altar_4 150 ===
+Default Text: происходит что-то странное. из алтаря исходит слишком много тёмной энергии. я не смогу поглотить её всю
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 151
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 151: Altar_5 151 ===
+Default Text: тьма исчезла. к счастью я выжил. но теперь моя рука проклята...
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 152: TrapDeath 152 ===
+Default Text: похоже... в той комнате была ловушка
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: принять
+  Next Node: 4
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 153: TrapDeactivate_1 153 ===
+Default Text: "вставьте монеты чтобы убрать ловушки первого уровня"... интересно
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: принять
+  Next Node: 154
+  Money Cost: 10
+  Requirements: No requirements; Consumes: True
+  Choice Events: 2 registered
+
+Default Choice 1:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 154: TrapDeactivate_2 154 ===
+Default Text: "вставьте монеты чтобы убрать ловушки второго уровня"... интересно
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: принять
+  Next Node: 155
+  Money Cost: 20
+  Requirements: No requirements; Consumes: True
+  Choice Events: 2 registered
+
+Default Choice 1:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 155: TrapDeactivate_3 155 ===
+Default Text: "вставьте монеты чтобы убрать ловушки третьего уровня"... интересно
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: принять
+  Next Node: 156
+  Money Cost: 30
+  Requirements: No requirements; Consumes: True
+  Choice Events: 2 registered
+
+Default Choice 1:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 156: TrapDeactivate_4 156 ===
+Default Text: "вставьте монеты чтобы убрать ловушки четвёртого уровня"... интересно
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: принять
+  Next Node: 157
+  Money Cost: 100
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+Default Choice 1:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 157: TrapDeactivate_5 157 ===
+Default Text: "убраны ловушки всех уровней"
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 158: Greed_death_timer 158 ===
+Default Text: " ты будешь наказан за ложь"
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 18
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 159: void 159 ===
+Default Text: здесь... очень много тёмной энергии. надо торопиться! у меня осталось очень мало времени!
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 18
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 160: vrata 160 ===
+Default Text: на стене надпись: "лишь ненависть сможет пройти дальше"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: надпись изменилась: "добро пожаловать в бездну"
+  Requirements: All of: WrathAmulet, GreedAmulet, PrideAmulet, LazinessAmulet, GluttonyAmulet, EnvyAmulet, LustAmulet; Consumes: True
+  Alternative Choices (1):
+    Alternative Choice 0:
+      Text: продолжить
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: False
+      Choice Events: 1 registered
+
+
+=== EVENT NODE 161: envy_narrator_appears 161 ===
+Default Text: Из густых теней за моей спиной бесшумно проявляется высокая фигура в рваном плаще. Его лицо скрыто глубоким капюшоном, но я чувствую на себе пристальный, ненасытный взгляд. Незнакомец не делает ни единого угрожающего движения, лишь тихо произносит: "Приветствую, путник. Подземелье редко принимает гостей, способных дойти так далеко. Ты ищешь путь? Знание? Или, быть может, силу, что покоится внизу? Я могу рассказать тебе историю. Выбери любую, и, быть может, она станет ключом к той двери, что не открывается силой."
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: послушать о сотворении
+  Next Node: 162
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+Default Choice 1:
+  Text: послушать о демонах
+  Next Node: 167
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+Default Choice 2:
+  Text: послушать о герое
+  Next Node: 172
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+Default Choice 3:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+Variant 0:
+  Alternative Text: "значит, ты хочешь послушать о гневе?"
+  Requirements: All of: WrathAmulet; Consumes: False
+  Alternative Choices (5):
+    Alternative Choice 0:
+      Text: послушать о сотворении
+      Next Node: 162
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 1:
+      Text: послушать о демонах
+      Next Node: 167
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 2:
+      Text: послушать о герое
+      Next Node: 172
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 3:
+      Text: послушать о гневе
+      Next Node: 176
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 4:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+Variant 1:
+  Alternative Text: "значит, ты хочешь послушать о похоти?"
+  Requirements: All of: LustAmulet; Consumes: False
+  Alternative Choices (5):
+    Alternative Choice 0:
+      Text: послушать о сотворении
+      Next Node: 162
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 1:
+      Text: послушать о демонах
+      Next Node: 167
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 2:
+      Text: послушать о герое
+      Next Node: 172
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 3:
+      Text: послушать о похоти
+      Next Node: 177
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 4:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+Variant 2:
+  Alternative Text: "значит, ты хочешь послушать о лени?"
+  Requirements: All of: LazinessAmulet; Consumes: False
+  Alternative Choices (5):
+    Alternative Choice 0:
+      Text: послушать о сотворении
+      Next Node: 162
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 1:
+      Text: послушать о демонах
+      Next Node: 167
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 2:
+      Text: послушать о герое
+      Next Node: 172
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 3:
+      Text: послушать о лени
+      Next Node: 178
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 4:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+Variant 3:
+  Alternative Text: "значит, ты хочешь послушать об алчности?"
+  Requirements: All of: GreedAmulet; Consumes: False
+  Alternative Choices (5):
+    Alternative Choice 0:
+      Text: послушать о сотворении
+      Next Node: 162
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 1:
+      Text: послушать о демонах
+      Next Node: 167
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 2:
+      Text: послушать о герое
+      Next Node: 172
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 3:
+      Text: послушать об алчности
+      Next Node: 179
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 4:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+Variant 4:
+  Alternative Text: "значит, ты хочешь послушать о гордыни?"
+  Requirements: All of: PrideAmulet; Consumes: False
+  Alternative Choices (5):
+    Alternative Choice 0:
+      Text: послушать о сотворении
+      Next Node: 162
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 1:
+      Text: послушать о демонах
+      Next Node: 167
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 2:
+      Text: послушать о герое
+      Next Node: 172
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 3:
+      Text: послушать о гордыни
+      Next Node: 180
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 4:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+Variant 5:
+  Alternative Text: "значит, ты хочешь послушать о чревоугодии?"
+  Requirements: All of: GluttonyAmulet; Consumes: False
+  Alternative Choices (5):
+    Alternative Choice 0:
+      Text: послушать о сотворении
+      Next Node: 162
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 1:
+      Text: послушать о демонах
+      Next Node: 167
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 2:
+      Text: послушать о герое
+      Next Node: 172
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 3:
+      Text: послушать о чревоугодии
+      Next Node: 181
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 4:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+Variant 6:
+  Alternative Text: "ты хочешь услышать... мою историю?"
+  Requirements: All of: SimpleBillet; Consumes: True
+  Alternative Choices (5):
+    Alternative Choice 0:
+      Text: послушать о сотворении
+      Next Node: 162
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 1:
+      Text: послушать о демонах
+      Next Node: 167
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 2:
+      Text: послушать о герое
+      Next Node: 172
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+    Alternative Choice 3:
+      Text: послушать о рассказчике
+      Next Node: 182
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 1 registered
+
+    Alternative Choice 4:
+      Text: уйти
+      Next Node: 5
+      Money Cost: 0
+      Requirements: No requirements; Consumes: True
+      Choice Events: 0 registered
+
+
+=== EVENT NODE 162: envy_story_creation_1 162 ===
+Default Text: Незнакомец тихо смеется: «Интересный выбор. История о начале... или о конце. Присядь, камень холоден, но это лишь добавит повествованию остроты. Знаешь, почему эти стены дышат таким леденящим одиночеством? Они были выстроены не как тюрьма, а как пробка. Как затычка в пробитом сосуде.»
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 163
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 163: envy_story_creation_2 163 ===
+Default Text: «Мир наверху... он не всегда был таким. Когда-то он был цельным. А потом в его основании появилась трещина. Не трещина, нет. Прорыв. Место, где реальность истончилась и открыла путь чему-то древнему и абсолютно чуждому. Чему-то, что не должно было коснуться этого мира.»
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 164
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 164: envy_story_creation_3 164 ===
+Default Text: «Чтобы сдержать этот расползающийся прорыв, и было воздвигнуто это подземелье. Каждый камень здесь — это заклятие сдерживания. Каждый коридор — лабиринт для того, что не имеет формы. А самый нижний уровень... это не комната. Это прямое наложение печати на саму рану мира.»
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 165
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 165: envy_story_creation_end 165 ===
+Default Text: Повествователь замолкает, его скрытое лицо поворачивается к запечатанной двери. «Это место — не темница. Это операция по спасению пациента, который даже не знает, что болен. И как любая операция, она требовала жертв. Великих жертв.»
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 166
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 166: envy_story_creation_death 166 ===
+Default Text: Незнакомец с интересом смотрит на меня: "похоже, я рассказывал истоию слишком долго и твое тело не может более сопротивлятся безумию"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 9
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 167: envy_story_demons_1 167 ===
+Default Text: «Ты чувствуешь их, да?» — его шепот становится едва слышным. — «Шевеление в тенях, что не отбрасывает свет. Они — детища. Порождения. Не воля стихий и не порча души.»
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 168
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 168: envy_story_demons_2 168 ===
+Default Text: «У каждого из них, от самого ничтожного слизня до тварей, что бродят в глубинах, есть один-единственный отец. Их создали. Создали с единственной целью — служить. Их воля — это отголосок воли их повелителя. Их сущность вылеплена по его образу и подобию.»
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 169
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 169: envy_story_demons_3 169 ===
+Default Text: Вдалеке раздается металлический скрежет, и Повествователь чуть вздрагивает, будто от приятного ощущения. «Они — его глаза, уши и когти в этом мире, от которого он отделён. Они не пришли сюда — они появились здесь, как плесень на сырой стене, выполняя его невысказанный приказ.»
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 170
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 170: envy_story_demons_end 170 ===
+Default Text: «Их ярость, их коварство, их безжалостность — всё это лишь слабое отражение того, что пылает в их создателе. Они — инструмент, обретший плоть. И их единственная цель — быть тем, чем их задумали. Совершенными слугами.»
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 171
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 171: envy_story_demons_death 171 ===
+Default Text: "Они... зовут тебя... прямо в бездну!"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 172: envy_story_hero_1 172 ===
+Default Text: «О, это моя любимая история. История о колдуне. О творце этого величественного склепа.» — в его голосе звучит ядовитая почтительность. — «Он был могущественен и мудр, и видел Прорыв еще до того, как он стал угрозой. Он знал, что для работы такой мощи потребуется... топливо.»
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 173
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 173: envy_story_hero_2 173 ===
+Default Text: Сила великих заклятий питается великими жертвами. И он был готов. Сначала он пожертвовал своим богатством. Все свои сокровища, магические артефакты, библиотеки. Потом он пожертвовал снова богатством — свою память о предках, родовые реликвии. Затем пришла очередь силы — львиную долю своей магии.»
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 174
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 174:  envy_story_hero_3 174 ===
+Default Text: «Но этого было мало. Он отдал богатство снова — благополучие своего рода. Ещё раз богатство — свои последние мирские связи. Потом — силу снова, окончательно, обратив себя в почти что простого смертного. И тогда потребовалась окончательная плата.»
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 175
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 175: envy_story_hero_end 175 ===
+Default Text: «Последняя жертва. Он отдал свой рассудок. Свою память, свою личность, своё «я». Теперь он бродит где-то в этих тёмных залах, ничего не помнящий безумец. Он спас всех, лишив себя всего. Семь раз. И никто... никто даже не знает его имени.»
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 176: envy_reacts_wrath 176 ===
+Default Text: «Оскверненная Кровь Солнца...» — Повествователь произносит это с редким для него почтением, смешанным с опаской и явной, пронзительной завистью. — «Его ярость — это не эмоция. Это фундаментальная сила, принцип распада. Он не ломает преграды — он стирает саму их суть из реальности. Всё рассыпается перед ним. Обладать такой силой... силой, перед которой ничто не устоит... Как же я... ему завидую.»
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 177: envy_reacts_lust 177 ===
+Default Text: Повествователь издает короткий, сухой смешок, но в нем слышится едва сдерживаемая досада. «А, самая юная... и самяа нетерпеливая. Ее оружие — не плоть, а разум. Она — виртуоз ментальных игр. Как ловко она получает то, что хочет, без единого усилия... И она почему-то платит самой черной монетой — презрением — нашему уважаемому Чревоугодие. Причины ее неприязни — загадка для меня.»
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 178: envy_reacts_sloth 178 ===
+Default Text: Повествователь замирает, его тень будто сгущается. В его голосе сквозит почтительная, горькая зависть. «Древнейший... и самый молчаливый из нас. Он старше многих миров. Какие бесконечные тайны он хранит... никто не знает. Он не суетится, не доказывает свою силу. Он просто есть. О, как я завидую этой уверенности, этой спокойной силе, что не требует никаких действий!»
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 179: envy_reacts_greed 179 ===
+Default Text: «Ненасытный скиталец,» — в голосе Повествователя слышится язвительная, завистливая насмешка. — «Он является туда, где чует добычу, в мгновение ока! Его способность быть везде, где есть хоть капля выгоды... Как же должно быть сладко... обладать всем, чего только пожелаешь. Как я завидую этой свободе брать!»
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 180: envy_reacts_pride 180 ===
+Default Text: Повествователь выдерживает долгую паузу. В его тихом, шипящем голосе звучит жгучая, съедающая его изнутри зависть. «Создание Солнца. Воплощение Закона. Он не просто горд — он есть само совершенство. Его воля — это непреложный принцип бытия. Быть рядом с ним — значит признать свое собственное ничтожество. О, какая это должна быть сладость! Какая мука — видеть такое совершенство и знать, что оно никогда не будет твоим!»
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 181:  envy_reacts_gluttony 181 ===
+Default Text: «Демон тысячи лиц и тысяч ненасытных желудков,» — Повествователь брезгливо морщится, но в его тоне слышна и неохотная, жадная зависть. «Он поглощает, переваривает и присваивает себе суть того, кого поглотил. Он — вечно голодная пустота... но какая же она полная! Колоссальная, неиссякаемая жизненная сила бьет из него ключом. Иногда я ловлю себя на мысли, как завидую этой простой, но такой всепоглощающей силе бытия.»
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 1 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 182:  envy_reacts_amulet 182 ===
+Default Text: "мне нечего тебе рассказать"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: уйти
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 183:  envy_reacts_amulet_2 183 ===
+Default Text: "Я — один из тех, кто хранит память о нём. Мы, чье сердце сжимается при виде чужого совершенства, — его последние последователи. Мы верим, что Зависть не умер, а лишь спит, рассеянный по миру. Мы ждем знака, мы собираем истории о других грехах, надеясь понять, как вернуть своего бога."
+OnNodeEnter Events: 1 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 184
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 184:  envy_reacts_amulet_3 184 ===
+Default Text: "Но я ничего не знаю о его наследии. У нас нет ни реликвий, ни заповедей. Только это чувство — острое, как лезвие, и убежденность, что наша тоска — это часть некоего великого замысла. Я — Десница, хранитель этой смутной веры. И когда я вижу силу Гнева или власть Гордыни, моя вера крепнет, ибо во мне просыпается та самая зависть, которую я боготворю. Возможно, собирая её по крупицам, мы однажды сложим из них целое"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 185
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 185:  envy_reacts_amulet_4 185 ===
+Default Text: "а теперь ступай. Навстречу бездне"
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: продолжить
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
+=== EVENT NODE 186: end 186 ===
+Default Text: Я стою на краю. Последняя печать повержена, и передо мной зияет сама Бездна. Это не тьма и не пустота. Это нечто древнее, бесконечное, живое. Оно не угрожает и не манит. Оно просто... есть. Шепот из бездны обволакивает разум, но это не слова. Это обещание покоя. Окончания борьбы. Возвращения к истоку. Я делаю шаг вперед. Вместо падения — принятие. Бездна не поглощает меня. Она становится мной, а я становлюсь ею. Все вопросы теряют смысл. Все цели растворены. Здесь нет страданий, нет самого «я». Только вечное, безмолвное единство. Я остаюсь здесь. Навсегда.
+OnNodeEnter Events: 0 registered
+
+--- DEFAULT CHOICES ---
+Default Choice 0:
+  Text: принять
+  Next Node: 5
+  Money Cost: 0
+  Requirements: No requirements; Consumes: True
+  Choice Events: 0 registered
+
+
+--- ITEM-BASED VARIANTS ---
+No item-based variants
+
